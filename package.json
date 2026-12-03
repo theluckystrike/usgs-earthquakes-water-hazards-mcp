@@ -1,0 +1,55 @@
+{
+  "name": "usgs-earthquakes-water-hazards-mcp",
+  "version": "1.0.0",
+  "description": "Live USGS earthquake catalog, significant seismic feeds, event details, and real-time NWIS streamflow and river gauge data over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/usgs-earthquakes-water-hazards-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/usgs-earthquakes-water-hazards-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/usgs-earthquakes-water-hazards-mcp/",
+  "bin": {
+    "usgs-earthquakes-water-hazards-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "usgs",
+    "earthquakes",
+    "seismic",
+    "streamflow",
+    "hydrology",
+    "catastrophe-risk",
+    "water-hazards",
+    "cloudflare-workers"
+  ]
+}

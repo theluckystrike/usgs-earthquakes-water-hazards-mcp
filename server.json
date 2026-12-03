@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/usgs-earthquakes-water-hazards-mcp",
+  "title": "USGS Earthquakes & Water Hazards MCP",
+  "description": "Live USGS earthquake catalog, significant seismic events, and real-time NWIS streamflow river gauges.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/usgs-earthquakes-water-hazards-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/usgs-earthquakes-water-hazards-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://usgs-earthquakes-water-hazards-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
