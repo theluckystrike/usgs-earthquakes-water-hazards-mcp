@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/usgs-earthquakes-water-hazards-mcp",
   "title": "USGS Earthquakes & Water Hazards MCP",
   "description": "Live USGS earthquake catalog, seismic feeds, and real-time NWIS streamflow gauges.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/usgs-earthquakes-water-hazards-mcp",
     "source": "github"
